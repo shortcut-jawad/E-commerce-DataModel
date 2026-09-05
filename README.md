@@ -10,7 +10,7 @@
 
 ---
 
-## 📖 Description
+## Description
 
 This repository presents a comprehensive data science and causal inference study performed on **Pakistan's largest e-commerce dataset**, encompassing over 500,000+ transaction records across multiple fiscal years. The project addresses two core business challenges: understanding true causal relationships behind customer buying behavior and accurately forecasting category-level demand.
 
@@ -18,7 +18,7 @@ Unlike standard predictive analytics that rely strictly on observational correla
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Features](#-features)
 - [Demo & Visual Highlights](#-demo--visual-highlights)
@@ -35,18 +35,18 @@ Unlike standard predictive analytics that rely strictly on observational correla
 
 ---
 
-## ✨ Features
+## Features
 
-- 🧹 **Large-Scale Preprocessing & Data Cleaning**: Processed over 500,000 transaction records, converting date formats, handling mixed-type columns (`price`, `qty_ordered`, `grand_total`), removing duplicates, and extracting temporal variables (`Year`, `Month`, `FY`).
-- 🎯 **Causal Model Specification (`DoWhy`)**: Modeled structural relationships using Directed Acyclic Graphs (DAGs) to isolate confounding variables such as seasonality, order quantity, and payment methods.
-- 📊 **Average Treatment Effect (ATE) Computation**: Built custom ATE calculation functions to measure the isolated impacts of discounts vs. seller commissions on cart size and total order counts.
-- 👥 **Customer Frequency Segmentation**: Classified customers into **High-Frequency**, **Moderate-Frequency**, and **Low-Frequency** segments based on historical ordering frequency to identify purchasing patterns.
-- 🔬 **Hypothesis Testing**: Performed Chi-Square ($\chi^2$) Tests of Independence to validate whether customer order frequency categories significantly dictate product category preferences.
-- 📈 **Machine Learning Demand Forecasting**: Trained Random Forest regression models to forecast monthly product demand, identifying persistent market dominance in categories like *Mobiles & Tablets*.
+- **Large-Scale Preprocessing & Data Cleaning**: Processed over 500,000 transaction records, converting date formats, handling mixed-type columns (`price`, `qty_ordered`, `grand_total`), removing duplicates, and extracting temporal variables (`Year`, `Month`, `FY`).
+- **Causal Model Specification (`DoWhy`)**: Modeled structural relationships using Directed Acyclic Graphs (DAGs) to isolate confounding variables such as seasonality, order quantity, and payment methods.
+- **Average Treatment Effect (ATE) Computation**: Built custom ATE calculation functions to measure the isolated impacts of discounts vs. seller commissions on cart size and total order counts.
+- **Customer Frequency Segmentation**: Classified customers into **High-Frequency**, **Moderate-Frequency**, and **Low-Frequency** segments based on historical ordering frequency to identify purchasing patterns.
+- **Hypothesis Testing**: Performed Chi-Square ($\chi^2$) Tests of Independence to validate whether customer order frequency categories significantly dictate product category preferences.
+- **Machine Learning Demand Forecasting**: Trained Random Forest regression models to forecast monthly product demand, identifying persistent market dominance in categories like *Mobiles & Tablets*.
 
 ---
 
-## 🖼️ Demo & Visual Highlights
+## Demo & Visual Highlights
 
 Below are key visual insights extracted from the study, illustrating the causal pipeline, category trends, customer segmentation, and treatment effect evaluations.
 
@@ -109,7 +109,7 @@ Interaction analysis showing how sales commissions, discounts, and dual promotio
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 ### Prerequisites
 
@@ -140,7 +140,7 @@ Ensure you have Python 3.8+ installed along with Jupyter Notebook or JupyterLab.
 
 ---
 
-## 🚀 Usage
+## Usage
 
 ### Running the Notebook
 
@@ -181,7 +181,7 @@ lis_ate, lis_cat = ate_cal(
 
 ---
 
-## 🛠️ Configuration & Methodology
+## Configuration & Methodology
 
 The analysis follows a 4-step framework:
 
@@ -199,7 +199,7 @@ The analysis follows a 4-step framework:
 
 ---
 
-## 🧪 Testing & Statistical Validation
+## Testing & Statistical Validation
 
 To verify whether customer frequency segments differ significantly in product choice, a **Chi-Square Test of Independence** was conducted:
 
@@ -215,7 +215,7 @@ To verify whether customer frequency segments differ significantly in product ch
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 E-commerce-DataModel/
@@ -236,7 +236,7 @@ E-commerce-DataModel/
 
 ---
 
-## 🗺️ Roadmap
+## Roadmap
 
 - [ ] **Prophet & LSTM Integration**: Incorporate advanced sequential neural networks and Facebook Prophet for long-horizon demand forecasting.
 - [ ] **Customer Lifetime Value (CLV) Modeling**: Build predictive CLV models combining order frequency and cart size trends.
@@ -244,7 +244,7 @@ E-commerce-DataModel/
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! To contribute:
 
@@ -256,13 +256,13 @@ Contributions are welcome! To contribute:
 
 ---
 
-## 📜 License
+## License
 
 Distributed under the **MIT License**. See `LICENSE` for more information.
 
 ---
 
-## 🙌 Credits & Acknowledgments
+## Credits & Acknowledgments
 
 ### Project Team
 - **Abdul Rafey**
@@ -277,6 +277,6 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 
 ---
 
-## 📬 Contact & Support
+## Contact & Support
 
 For queries, suggestions, or collaboration opportunities, please open an issue in the [GitHub Issue Tracker](https://github.com/shortcut-jawad/E-commerce-DataModel/issues).
